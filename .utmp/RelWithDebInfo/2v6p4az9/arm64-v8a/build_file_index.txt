@@ -1,0 +1,3 @@
+/media/carlos/Nuevo vol/personal/Plantilla Basica FlappyBird/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/media/carlos/Nuevo vol/personal/Plantilla Basica FlappyBird/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/FramePacing/CMakeLists.txt
+/media/carlos/Nuevo vol/personal/Plantilla Basica FlappyBird/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

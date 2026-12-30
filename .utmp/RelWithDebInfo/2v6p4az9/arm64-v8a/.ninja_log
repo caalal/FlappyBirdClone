@@ -1,0 +1,12 @@
+# ninja log v5
+5	2768	1798627458264481600	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	c6fa0d0f74482693
+2830	4358	1798627459870336700	/media/carlos/Nuevo vol/personal/Plantilla Basica FlappyBird/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2v6p4az9/obj/arm64-v8a/libswappywrapper.so	21f842adca520540
+4	12049	1798627467098910300	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	7639f6819f717e0a
+3	12188	1798627467555484400	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	8f9760ceedc628e
+3	12214	1798627467585157300	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d6bfd2e30de1d60c
+4	12243	1798627467410548500	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	4b12a4ab60325dc5
+4	12294	1798627467670528800	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	fcd96ea125293e4e
+4	12299	1798627467410818200	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	8006c946652f73ca
+3	12344	1798627467849501700	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	30daf5cdbb4b846d
+4	12525	1798627468039997500	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	9e8950338347a8e7
+12525	12574	1798627468094388000	/media/carlos/Nuevo vol/personal/Plantilla Basica FlappyBird/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2v6p4az9/obj/arm64-v8a/libgame.so	84382045290cdf0
